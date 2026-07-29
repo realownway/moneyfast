@@ -46,7 +46,7 @@ from espn import (
     get_categorized_games,
     match_kalshi_to_espn as match_polymarket_to_espn,
 )
-from polymarket_client import PolymarketClient, PolymarketWebSocket
+from polymarket_client import PolymarketClient
 
 logging.basicConfig(
     level=logging.INFO,
