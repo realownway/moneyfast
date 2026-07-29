@@ -24,7 +24,7 @@ from db import (
     set_config,
 )
 from espn import KALSHI_TO_ESPN, SPORT_FINAL_PERIOD, get_scoreboard, match_kalshi_to_espn
-from kalshi_client import KalshiClient
+from polymarket_client import PolymarketClient
 from scanner import MIN_SCORE_LEAD
 
 # --- Pydantic response models ---
