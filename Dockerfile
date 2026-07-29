@@ -11,6 +11,6 @@ RUN uv sync --no-dev
 
 # Copy app code (bust cache via ARG)
 ARG CACHE_BUST=0
-COPY kalshi_client.py scanner.py api.py db.py espn.py ./
+COPY polymarket_client.py scanner.py api.py db.py espn.py ./
 
 CMD ["uv", "run", "uvicorn", "api:app", "--host", "0.0.0.0", "--port", "8000"]
