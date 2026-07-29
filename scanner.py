@@ -44,7 +44,7 @@ from db import (
 from espn import (
     game_meets_timing,
     get_categorized_games,
-    match_polymarket_to_espn,
+    match_kalshi_to_espn as match_polymarket_to_espn,
 )
 from polymarket_client import PolymarketClient, PolymarketWebSocket
 
